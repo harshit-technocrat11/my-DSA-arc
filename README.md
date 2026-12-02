@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0752-open-the-lock](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0752-open-the-lock) |
 | [0846-hand-of-straights](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0860-lemonade-change) |
+| [0877-stone-game](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0881-boats-to-save-people) |
 | [0931-minimum-falling-path-sum](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0931-minimum-falling-path-sum) |
 | [0934-shortest-bridge](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0934-shortest-bridge) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0877-stone-game](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0070-climbing-stairs) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0628-maximum-product-of-three-numbers) |
+| [0877-stone-game](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0973-k-closest-points-to-origin) |
 | [1922-count-good-numbers](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/1922-count-good-numbers) |
 | [2101-detonate-the-maximum-bombs](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/2101-detonate-the-maximum-bombs) |
@@ -767,4 +770,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0337-house-robber-iii](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0337-house-robber-iii) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/harshit-technocrat11/my-DSA-arc/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
